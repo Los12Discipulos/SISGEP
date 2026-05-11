@@ -1,56 +1,106 @@
-
-[10-May-2026 00:22:52 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 00:22:52 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+[09-May-2026 19:25:44 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 27
+[09-May-2026 19:25:44 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 35
+[09-May-2026 19:25:54 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 27
+[09-May-2026 19:25:54 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 35
+[09-May-2026 19:25:55 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 27
+[09-May-2026 19:25:55 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 35
+[09-May-2026 19:25:57 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 27
+[09-May-2026 19:25:57 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 35
+[09-May-2026 19:26:20 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 27
+[09-May-2026 19:26:20 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 35
+[09-May-2026 19:29:06 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 31
+[09-May-2026 19:29:06 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 39
+[09-May-2026 19:29:14 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 31
+[09-May-2026 19:29:14 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 39
+[09-May-2026 19:31:06 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 72
+[09-May-2026 19:31:06 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 80
+[09-May-2026 19:31:45 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 72
+[09-May-2026 19:31:45 America/Caracas] PHP Warning:  Undefined variable $id_cuenta in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 80
+[09-May-2026 22:44:19 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/frontend/../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/frontend/sisgep_confirmar.php on line 13
+[09-May-2026 22:44:19 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/frontend/../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/frontend/sisgep_confirmar.php:13
 Stack trace:
 #0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 00:23:16 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 00:23:16 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+  thrown in /home2/resuelve/public_html/frontend/sisgep_confirmar.php on line 13
+[09-May-2026 22:44:41 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/frontend/../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/frontend/sisgep_confirmar.php on line 13
+[09-May-2026 22:44:41 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/frontend/../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/frontend/sisgep_confirmar.php:13
 Stack trace:
 #0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 00:23:19 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 00:23:19 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+  thrown in /home2/resuelve/public_html/frontend/sisgep_confirmar.php on line 13
+[10-May-2026 00:34:56 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:34:59 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:35:04 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:35:06 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:35:08 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:35:10 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:35:15 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:36:19 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:37:39 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:37:41 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:37:43 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:37:45 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 00:37:46 America/Caracas] PHP Parse error:  syntax error, unexpected identifier "el" in /home2/resuelve/public_html/frontend/sisgep_auditoria.php on line 174
+[10-May-2026 09:22:00 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:22:00 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:52 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:52 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:56 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:56 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:57 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:57 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:57 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:57 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:58 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:59 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:59 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:59 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:59 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:24:59 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:24:59 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:28:34 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:28:34 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:31:33 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:31:33 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:31:38 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:31:38 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:33 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:33 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:35 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:35 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:37 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:37 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:37 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:37 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:37 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:37 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:38 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:38 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:38 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:38 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:38 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:38 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:32:41 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:32:41 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 09:35:12 America/Caracas] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/resuelve/public_html/frontend/sisgep_login.php:1) in /home2/resuelve/public_html/frontend/sisgep_login.php on line 77
+[10-May-2026 09:35:12 America/Caracas] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/resuelve/public_html/frontend/sisgep_login.php on line 78
+[10-May-2026 10:51:35 America/Caracas] PHP Warning:  Undefined array key "usuario" in /home2/resuelve/public_html/frontend/auditoriatecnica.php on line 51
+[10-May-2026 10:51:58 America/Caracas] PHP Warning:  Undefined array key "usuario" in /home2/resuelve/public_html/frontend/auditoriatecnica.php on line 51
+[10-May-2026 10:52:01 America/Caracas] PHP Warning:  Undefined array key "usuario" in /home2/resuelve/public_html/frontend/auditoriatecnica.php on line 51
+[10-May-2026 11:30:48 America/Caracas] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'usuario' in 'field list' in /home2/resuelve/public_html/frontend/sisgep_biometria.php:11
 Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 00:23:20 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 00:23:20 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+#0 /home2/resuelve/public_html/frontend/sisgep_biometria.php(11): PDO->prepare('SELECT perfil_t...')
+#1 {main}
+  thrown in /home2/resuelve/public_html/frontend/sisgep_biometria.php on line 11
+[10-May-2026 11:43:35 America/Caracas] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.usuario' in 'field list' in /home2/resuelve/public_html/frontend/sisgep_verificado_final.php:13
 Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
-[10-May-2026 03:20:04 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 11
-[10-May-2026 03:20:04 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:11
-Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 11
-[10-May-2026 17:54:38 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:38 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
-Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:39 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:39 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
-Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:40 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:40 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
-Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:44 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:44 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
-Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:45 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:45 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
-Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:57 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
-[10-May-2026 17:54:57 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
-Stack trace:
-#0 {main}
-  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+#0 /home2/resuelve/public_html/frontend/sisgep_verificado_final.php(13): PDO->prepare('\n    SELECT c.p...')
+#1 {main}
+  thrown in /home2/resuelve/public_html/frontend/sisgep_verificado_final.php on line 13
