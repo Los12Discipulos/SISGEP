@@ -1,0 +1,56 @@
+
+[10-May-2026 00:22:52 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 00:22:52 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 00:23:16 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 00:23:16 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 00:23:19 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 00:23:19 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 00:23:20 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 00:23:20 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 7
+[10-May-2026 03:20:04 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_auditoria.php on line 11
+[10-May-2026 03:20:04 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_auditoria.php:11
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_auditoria.php on line 11
+[10-May-2026 17:54:38 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:38 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:39 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:39 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:40 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:40 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:44 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:44 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:45 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:45 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:57 America/Caracas] PHP Warning:  require_once(/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php): Failed to open stream: No such file or directory in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
+[10-May-2026 17:54:57 America/Caracas] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/resuelve/public_html/../../../sisgepcore/sisgep_conectarbd.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/resuelve/public_html/sisgep_listadousuarios.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/resuelve/public_html/sisgep_listadousuarios.php on line 9
