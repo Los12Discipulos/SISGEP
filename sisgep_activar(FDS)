@@ -1,0 +1,90 @@
+<?php
+/**
+ * SISGEP - Procesador de Verificación de Correo (Actualizado)
+ * Ubicación: /home2/resuelve/public_html/sisgep_activar.php
+ */
+
+// 1. Conexión y Seguridad (Rutas ajustadas al núcleo protegido)
+require_once __DIR__ . '/sisgepcore/sisgep_conectarbd.php';
+require_once __DIR__ . '/sisgepcore/sisgep_encriptado.php';
+
+// 2. Capturar ID de cuenta y Token de la URL
+// El enlace en el correo debe ser: sisgep_activar.php?id=VALOR&token=VALOR
+$id_cuenta = isset($_GET['id']) ? intval($_GET['id']) : 0;
+$token_recibido = $_GET['token'] ?? '';
+
+if (empty($token_recibido) || $id_cuenta === 0) {
+    die("Error: Parámetros de seguridad incompletos.");
+}
+
+try {
+    $pdo->beginTransaction();
+
+    // 3. Buscar el token en la tabla independiente 'registro_tokens'
+    // Verificamos que no haya expirado (NOW())
+    $sql_token = "SELECT id_token, token_seguro FROM registro_tokens 
+                  WHERE id_cuenta = ? AND fecha_expiracion > NOW() 
+                  LIMIT 1";
+    
+    $stmt = $pdo->prepare($sql_token);
+    $stmt->execute([$id_cuenta]);
+    $reg_token = $stmt->fetch();
+
+    if ($reg_token) {
+        // 4. Validar el Token: Desencriptamos el de la BD para comparar con el de la URL
+        $token_bd_plano = SisgepSecurity::decryptData($reg_token['token_seguro']);
+
+        if ($token_recibido === $token_bd_plano) {
+            
+            // 5. ACTIVACIÓN: Actualizamos 'cuentas_acceso' con los nombres de columna de DBeaver
+            // estatus_verificado = 1, fecha_verificado = NOW()
+            $update = $pdo->prepare("UPDATE cuentas_acceso 
+                                     SET estatus_verificado = 1, fecha_verificado = NOW() 
+                                     WHERE id_cuenta = ?");
+            $update->execute([$id_cuenta]);
+
+            // 6. LIMPIEZA: Borramos el token usado para que no se pueda reutilizar
+            $delete = $pdo->prepare("DELETE FROM registro_tokens WHERE id_cuenta = ?");
+            $delete->execute([$id_cuenta]);
+
+            $pdo->commit();
+
+            // --- INTERFAZ DE ÉXITO ---
+            ?>
+            <!DOCTYPE html>
+            <html lang="es">
+            <head>
+                <meta charset="UTF-8">
+                <title>SISGEP - Cuenta Activada</title>
+                <style>
+                    body { font-family: 'Segoe UI', sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+                    .card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; max-width: 400px; }
+                    h2 { color: #28a745; margin-bottom: 10px; }
+                    p { color: #555; line-height: 1.5; }
+                    .btn { display: inline-block; margin-top: 25px; padding: 12px 25px; background: #007bff; color: white; text-decoration: none; border-radius: 6px; font-weight: bold; }
+                </style>
+            </head>
+            <body>
+                <div class="card">
+                    <h2>¡Verificación Exitosa!</h2>
+                    <p>Tu cuenta ha sido activada correctamente en el sistema.</p>
+                    <p>Ya puedes acceder a todas las herramientas integradas de SISGEP.</p>
+                    <a href="frontend/sisgep_login.php" class="btn">Iniciar Sesión</a>
+                </div>
+            </body>
+            </html>
+            <?php
+        } else {
+            $pdo->rollBack();
+            echo "<h2>Error de Seguridad</h2><p>El código de verificación no coincide.</p>";
+        }
+    } else {
+        $pdo->rollBack();
+        echo "<h2>Enlace Expirado</h2><p>El tiempo para activar la cuenta ha vencido o el enlace ya fue usado.</p>";
+    }
+
+} catch (Exception $e) {
+    if ($pdo->inTransaction()) $pdo->rollBack();
+    error_log("Error crítico en activación SISGEP: " . $e->getMessage());
+    die("Error temporal en el sistema de activación.");
+}
